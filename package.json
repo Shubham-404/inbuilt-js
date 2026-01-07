@@ -1,0 +1,36 @@
+{
+  "name": "inbuilt-js",
+  "version": "1.0.0",
+  "description": "Import all Node.js built-in modules from one convenient package with conventional names",
+  "main": "inbuilt-js.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "builtin",
+    "modules",
+    "fs",
+    "http",
+    "https",
+    "crypto",
+    "utilities",
+    "node-modules",
+    "inbuilt",
+    "core-modules"
+  ],
+  "author": "Shubham-404 shubh.shubhamkrsingh@gmail.com",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shubham-404/inbuilt-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shubham-404/inbuilt-js/issues"
+  },
+  "homepage": "https://github.com/Shubham-404/inbuilt-js#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
